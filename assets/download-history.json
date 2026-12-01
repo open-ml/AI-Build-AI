@@ -189,12 +189,13 @@
     "2026-11-23": 1324,
     "2026-11-25": 1325,
     "2026-11-26": 1325,
-    "2026-11-29": 1326
+    "2026-11-29": 1326,
+    "2026-12-01": 1326
   },
   "first_observation": {
     "date": "2026-04-27",
     "source": "git history of assets/downloads.svg"
   },
-  "repo": "aibuildai-inc/AI-Build-AI",
+  "repo": "open-ml/AI-Build-AI",
   "timezone": "UTC"
 }
